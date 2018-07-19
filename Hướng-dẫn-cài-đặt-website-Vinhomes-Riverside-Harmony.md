@@ -1,4 +1,4 @@
-1. Cài đặt .NET Core
+### 1. Cài đặt .NET Core
 * Download .NET Core runtime:  
 `wget https://download.microsoft.com/download/9/5/6/9568826C-E3F6-44A7-9F75-DD8E6AB29543/dotnet-centos-x64.1.1.1.tar.gz`
 
@@ -21,14 +21,14 @@ Kiểm tra lại
 dotnet
 ```
 
-2. Cài đặt MongoDB:
+### 2. Cài đặt MongoDB:
 * Cài đặt theo hướng dẫn của trang sau:
 [https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-centos-7](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-centos-7)
 * Copy DB backup file lên server `vhrdb.zip`
 * Unzip: `unzip vhrdb.zip`
 * Restore database: `mongorestore`
 
-3. Cài đặt Nginx:
+### 3. Cài đặt Nginx:
 Cài đặt theo hướng dẫn của trang sau:
 ```
 sudo yum install epel-release
@@ -36,7 +36,7 @@ sudo yum install nginx
 sudo systemctl start nginx
 ```
 
-4. Restore asset files:
+### 4. Restore asset files:
 * Upload file `vhr-files.zip` lên server
 * Unzip: `unzip vhr-files.zip`
 * Tạo folder `data` cho ứng dụng:
@@ -49,7 +49,7 @@ sudo mv vhr /var/www/data
 sudo chmod 755 /var/www/data/vhr
 ```
 
-4. Setup API server
+### 5. Setup API server
 * Copy file `vhr-api.zip` lên server
 * Unzip: `unzip vhr-api.zip`
 * Copy folder:
@@ -83,17 +83,17 @@ sudo systemctl daemon-reload
 sudo systemctl start vhr-api
 ```
 
-5. Setup giao diện người dùng
+### 6. Setup giao diện người dùng
 * Copy file `vhr-web.zip` lên server
 * Unzip: `unzip vhr-web.zip`
 * Copy folder: `sudo mv vhr-web /var/www`
 
-6. Setup giao diện quản trị
+### 7. Setup giao diện quản trị
 * Copy file `vhr-admin.zip` lên server
 * Unzip: `unzip vhr-admin.zip`
 * Copy folder: `sudo mv vhr-admin /var/www`
 
-7. Setup nginx:
+### 8. Setup nginx:
 * Tạo file configuration mới: `sudo vim /etc/nginx/conf.d/vhr.conf`
 * Thêm vào file nội dung sau:
 ```
