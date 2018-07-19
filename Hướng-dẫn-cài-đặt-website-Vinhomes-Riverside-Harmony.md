@@ -1,6 +1,3 @@
-# Hướng dẫn cài đặt trang web VHR2
-## Cài đặt backend API
-
 1. Cài đặt .NET Core
 * Download .NET Core runtime:  
 `wget https://download.microsoft.com/download/9/5/6/9568826C-E3F6-44A7-9F75-DD8E6AB29543/dotnet-centos-x64.1.1.1.tar.gz`
